@@ -204,6 +204,6 @@ This dataset is provided for research purposes. Please cite this repository if y
 @misc{cognitive-dataset,
   title     = {Cognitive Dataset: A Bilingual Dataset for Personality Traits and Cognitive Bias Classification},
   year      = {2025},
-  url       = {https://github.com/your-repo/cognitive-dataset}
+  url       = {[https://github.com/your-repo/cognitive-dataset](https://github.com/ztr20213385/Cognitive-Dataset-)}
 }
 ```
